@@ -174,29 +174,32 @@ Here is a visual walk-through of the application modules.
 
 ### 1. Application Dashboard
 The command center displays system usage statistics, active security status, and a real-time system audit feed.
-![Dashboard View](Dashboard.png)
+
+<img width="1913" height="999" alt="Dashboard" src="https://github.com/user-attachments/assets/4e5c12a8-262d-42a3-8f83-228472e19e05" />
+
 ---
 
 ### 2. Zero-Knowledge Credentials Vault
 Secured by PBKDF2-HMAC-SHA256 master key derivation and row-level AES-256-GCM encryption. Includes an interactive password complexity gauge.
- 
-![alt text](Vault.png)
+
+ <img width="1896" height="944" alt="Vault" src="https://github.com/user-attachments/assets/55d458f2-88c4-49ff-b653-f547dee09cc9" />
+
 ---
 
 ### 3. Asymmetric Envelope Messaging (RSA)
 Demonstrating secure key-pair generation (up to 4096 bits) and RSA-OAEP payload encapsulation.
 
-![alt text](rsa.png)
+<img width="1915" height="1000" alt="rsa" src="https://github.com/user-attachments/assets/600229f7-896b-40cd-afda-160dc947b894" />
 ---
 
 ### 4. Hash
 
-![alt text](hash.png)
+<img width="1908" height="997" alt="hash" src="https://github.com/user-attachments/assets/4e2a1f6c-6f10-40cd-b001-320e140ff062" />
 ---
 
 ### 5. Directory Integrity Audits
 Establishes recursive folder hash baselines and detects alterations (additions, modifications, deletions) in real time.
 
-![alt text](integrity.png)
+<img width="1897" height="971" alt="integrity" src="https://github.com/user-attachments/assets/45cc4b84-f9ca-4e45-88ac-301213680f15" />
 ---
 ---
