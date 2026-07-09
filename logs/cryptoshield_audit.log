@@ -1,0 +1,239 @@
+2026-06-24 11:07:34 | [INFO] | Generated secure AES-128 key
+2026-06-24 11:07:34 | [INFO] | Generated secure AES-192 key
+2026-06-24 11:07:34 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:07:34 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:07:34 | [INFO] | AES-256 encrypted text of length 36 in 81.874ms
+2026-06-24 11:07:34 | [INFO] | AES-256 decrypted text successfully in 0.357ms
+2026-06-24 11:07:34 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:07:34 | [ERROR] | AES decryption failed: integrity check failed / MAC invalid
+2026-06-24 11:07:34 | [INFO] | Generated secure AES-128 key
+2026-06-24 11:07:34 | [INFO] | AES-128 encrypted file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_aes_file_encryption_decry0\secret.txt' -> 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_aes_file_encryption_decry0\secret.txt.enc' in 1.198ms
+2026-06-24 11:07:34 | [INFO] | AES-128 decrypted file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_aes_file_encryption_decry0\secret.txt.enc' -> 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_aes_file_encryption_decry0\secret_restored.txt' in 1.929ms
+2026-06-24 11:07:34 | [INFO] | Hashed text using SHA-256 in 0.087ms
+2026-06-24 11:07:34 | [INFO] | Hashed text using SHA-512 in 0.530ms
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_file_hashing0\data.bin' (4300 bytes) using SHA-256 in 0.357ms
+2026-06-24 11:07:34 | [INFO] | Exported hash to 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_export_hash0\hash_export.txt'
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.315ms
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.508ms
+2026-06-24 11:07:34 | [INFO] | Generated integrity baseline for 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor' with 2 files.
+2026-06-24 11:07:34 | [INFO] | Saved integrity baseline snapshot to 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\snapshot.baseline.json'
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.267ms
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.286ms
+2026-06-24 11:07:34 | [INFO] | Integrity check passed for directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor'. All files match baseline.
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_a.txt' (16 bytes) using SHA-256 in 0.296ms
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.241ms
+2026-06-24 11:07:34 | [CRITICAL] | Integrity check failed: Directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor' modified! (1 modified, 0 deleted)
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.247ms
+2026-06-24 11:07:34 | [CRITICAL] | Integrity check failed: Directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor' modified! (0 modified, 1 deleted)
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.323ms
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.243ms
+2026-06-24 11:07:34 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor\file_c.txt' (7 bytes) using SHA-256 in 0.452ms
+2026-06-24 11:07:34 | [INFO] | Integrity check passed for directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_directory_integrity_check0\monitor'. All files match baseline.
+2026-06-24 11:07:34 | [INFO] | Generated RSA-2048 key pair in 505.070ms
+2026-06-24 11:07:36 | [INFO] | Generated RSA-2048 key pair in 1770.110ms
+2026-06-24 11:07:43 | [INFO] | Generated RSA-2048 key pair in 6514.330ms
+2026-06-24 11:07:43 | [INFO] | Generated RSA-2048 key pair in 385.290ms
+2026-06-24 11:07:43 | [INFO] | Securely shredded file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_file_shredder0\erase_me.txt' using 3 passes.
+2026-06-24 11:07:48 | [INFO] | Generated RSA-2048 key pair in 4728.520ms
+2026-06-24 11:07:48 | [INFO] | Signed text using RSA-2048 in 87.913ms
+2026-06-24 11:07:48 | [INFO] | Text signature verified successfully.
+2026-06-24 11:07:48 | [WARNING] | Text signature verification failed: invalid signature or tampered data
+2026-06-24 11:07:50 | [INFO] | Generated RSA-2048 key pair in 1375.169ms
+2026-06-24 11:07:50 | [WARNING] | Text signature verification failed: invalid signature or tampered data
+2026-06-24 11:07:59 | [INFO] | Generated RSA-2048 key pair in 9235.891ms
+2026-06-24 11:07:59 | [INFO] | Signed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_file_signatures0\contract.pdf' (38 bytes) using RSA-2048 in 84.450ms
+2026-06-24 11:07:59 | [INFO] | File 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_file_signatures0\contract.pdf' signature verified successfully.
+2026-06-24 11:07:59 | [WARNING] | File 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-3\test_file_signatures0\contract.pdf' signature verification failed: mismatch/tampering
+2026-06-24 11:07:59 | [INFO] | Initialized new secure vault database.
+2026-06-24 11:07:59 | [WARNING] | Vault unlock attempt failed: MAC check failed
+2026-06-24 11:07:59 | [INFO] | Vault unlocked successfully.
+2026-06-24 11:07:59 | [INFO] | Added new secure credential record to vault.
+2026-06-24 11:07:59 | [INFO] | Updated vault record ID 1.
+2026-06-24 11:08:00 | [INFO] | Vault master password changed. Database re-encrypted.
+2026-06-24 11:08:00 | [WARNING] | Vault unlock attempt failed: MAC check failed
+2026-06-24 11:08:00 | [INFO] | Vault unlocked successfully.
+2026-06-24 11:08:00 | [INFO] | Deleted vault record ID 1.
+2026-06-24 11:08:27 | [INFO] | Generated secure AES-128 key
+2026-06-24 11:08:27 | [INFO] | Generated secure AES-192 key
+2026-06-24 11:08:27 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:08:27 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:08:27 | [INFO] | AES-256 encrypted text of length 36 in 15.345ms
+2026-06-24 11:08:27 | [INFO] | AES-256 decrypted text successfully in 0.332ms
+2026-06-24 11:08:27 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:08:27 | [ERROR] | AES decryption failed: integrity check failed / MAC invalid
+2026-06-24 11:08:27 | [INFO] | Generated secure AES-128 key
+2026-06-24 11:08:27 | [INFO] | AES-128 encrypted file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_aes_file_encryption_decry0\secret.txt' -> 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_aes_file_encryption_decry0\secret.txt.enc' in 1.313ms
+2026-06-24 11:08:27 | [INFO] | AES-128 decrypted file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_aes_file_encryption_decry0\secret.txt.enc' -> 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_aes_file_encryption_decry0\secret_restored.txt' in 2.787ms
+2026-06-24 11:08:27 | [INFO] | Hashed text using SHA-256 in 0.069ms
+2026-06-24 11:08:27 | [INFO] | Hashed text using SHA-512 in 0.058ms
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_file_hashing0\data.bin' (4300 bytes) using SHA-256 in 0.631ms
+2026-06-24 11:08:27 | [INFO] | Exported hash to 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_export_hash0\hash_export.txt'
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.287ms
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.307ms
+2026-06-24 11:08:27 | [INFO] | Generated integrity baseline for 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor' with 2 files.
+2026-06-24 11:08:27 | [INFO] | Saved integrity baseline snapshot to 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\snapshot.baseline.json'
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.595ms
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.414ms
+2026-06-24 11:08:27 | [INFO] | Integrity check passed for directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor'. All files match baseline.
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_a.txt' (16 bytes) using SHA-256 in 0.321ms
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.248ms
+2026-06-24 11:08:27 | [CRITICAL] | Integrity check failed: Directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor' modified! (1 modified, 0 deleted)
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.252ms
+2026-06-24 11:08:27 | [CRITICAL] | Integrity check failed: Directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor' modified! (0 modified, 1 deleted)
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.453ms
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.348ms
+2026-06-24 11:08:27 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor\file_c.txt' (7 bytes) using SHA-256 in 0.327ms
+2026-06-24 11:08:27 | [INFO] | Integrity check passed for directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_directory_integrity_check0\monitor'. All files match baseline.
+2026-06-24 11:08:31 | [INFO] | Generated RSA-2048 key pair in 3258.710ms
+2026-06-24 11:08:35 | [INFO] | Generated RSA-2048 key pair in 4059.710ms
+2026-06-24 11:08:39 | [INFO] | Generated RSA-2048 key pair in 3753.613ms
+2026-06-24 11:08:39 | [INFO] | Generated RSA-2048 key pair in 621.159ms
+2026-06-24 11:08:39 | [INFO] | Securely shredded file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_file_shredder0\erase_me.txt' using 3 passes.
+2026-06-24 11:08:41 | [INFO] | Generated RSA-2048 key pair in 1757.260ms
+2026-06-24 11:08:41 | [INFO] | Signed text using RSA-2048 in 92.527ms
+2026-06-24 11:08:41 | [INFO] | Text signature verified successfully.
+2026-06-24 11:08:41 | [WARNING] | Text signature verification failed: invalid signature or tampered data
+2026-06-24 11:08:43 | [INFO] | Generated RSA-2048 key pair in 1524.375ms
+2026-06-24 11:08:43 | [WARNING] | Text signature verification failed: invalid signature or tampered data
+2026-06-24 11:08:48 | [INFO] | Generated RSA-2048 key pair in 5391.234ms
+2026-06-24 11:08:48 | [INFO] | Signed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_file_signatures0\contract.pdf' (38 bytes) using RSA-2048 in 93.607ms
+2026-06-24 11:08:48 | [INFO] | File 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_file_signatures0\contract.pdf' signature verified successfully.
+2026-06-24 11:08:48 | [WARNING] | File 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-4\test_file_signatures0\contract.pdf' signature verification failed: mismatch/tampering
+2026-06-24 11:08:49 | [INFO] | Initialized new secure vault database.
+2026-06-24 11:08:49 | [WARNING] | Vault unlock attempt failed: MAC check failed
+2026-06-24 11:08:49 | [INFO] | Vault unlocked successfully.
+2026-06-24 11:08:49 | [INFO] | Added new secure credential record to vault.
+2026-06-24 11:08:49 | [INFO] | Updated vault record ID 1.
+2026-06-24 11:08:49 | [INFO] | Vault master password changed. Database re-encrypted.
+2026-06-24 11:08:49 | [WARNING] | Vault unlock attempt failed: MAC check failed
+2026-06-24 11:08:49 | [INFO] | Vault unlocked successfully.
+2026-06-24 11:08:49 | [INFO] | Deleted vault record ID 1.
+2026-06-24 11:09:02 | [INFO] | Generated secure AES-128 key
+2026-06-24 11:09:02 | [INFO] | Generated secure AES-192 key
+2026-06-24 11:09:02 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:09:02 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:09:02 | [INFO] | AES-256 encrypted text of length 36 in 14.577ms
+2026-06-24 11:09:02 | [INFO] | AES-256 decrypted text successfully in 0.388ms
+2026-06-24 11:09:02 | [INFO] | Generated secure AES-256 key
+2026-06-24 11:09:02 | [ERROR] | AES decryption failed: integrity check failed / MAC invalid
+2026-06-24 11:09:02 | [INFO] | Generated secure AES-128 key
+2026-06-24 11:09:02 | [INFO] | AES-128 encrypted file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_aes_file_encryption_decry0\secret.txt' -> 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_aes_file_encryption_decry0\secret.txt.enc' in 1.253ms
+2026-06-24 11:09:02 | [INFO] | AES-128 decrypted file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_aes_file_encryption_decry0\secret.txt.enc' -> 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_aes_file_encryption_decry0\secret_restored.txt' in 2.014ms
+2026-06-24 11:09:02 | [INFO] | Hashed text using SHA-256 in 0.070ms
+2026-06-24 11:09:02 | [INFO] | Hashed text using SHA-512 in 0.041ms
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_file_hashing0\data.bin' (4300 bytes) using SHA-256 in 0.350ms
+2026-06-24 11:09:02 | [INFO] | Exported hash to 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_export_hash0\hash_export.txt'
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.325ms
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.394ms
+2026-06-24 11:09:02 | [INFO] | Generated integrity baseline for 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor' with 2 files.
+2026-06-24 11:09:02 | [INFO] | Saved integrity baseline snapshot to 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\snapshot.baseline.json'
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.321ms
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.326ms
+2026-06-24 11:09:02 | [INFO] | Integrity check passed for directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor'. All files match baseline.
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_a.txt' (16 bytes) using SHA-256 in 0.329ms
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.295ms
+2026-06-24 11:09:02 | [CRITICAL] | Integrity check failed: Directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor' modified! (1 modified, 0 deleted)
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.423ms
+2026-06-24 11:09:02 | [CRITICAL] | Integrity check failed: Directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor' modified! (0 modified, 1 deleted)
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.238ms
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.518ms
+2026-06-24 11:09:02 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor\file_c.txt' (7 bytes) using SHA-256 in 0.262ms
+2026-06-24 11:09:02 | [INFO] | Integrity check passed for directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_directory_integrity_check0\monitor'. All files match baseline.
+2026-06-24 11:09:03 | [INFO] | Generated RSA-2048 key pair in 1197.504ms
+2026-06-24 11:09:09 | [INFO] | Generated RSA-2048 key pair in 5790.034ms
+2026-06-24 11:09:11 | [INFO] | Generated RSA-2048 key pair in 2105.566ms
+2026-06-24 11:09:11 | [INFO] | RSA encrypted message in 2.817ms
+2026-06-24 11:09:11 | [INFO] | RSA decrypted message successfully in 93.742ms
+2026-06-24 11:09:15 | [INFO] | Generated RSA-2048 key pair in 3343.372ms
+2026-06-24 11:09:15 | [INFO] | Securely shredded file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_file_shredder0\erase_me.txt' using 3 passes.
+2026-06-24 11:09:18 | [INFO] | Generated RSA-2048 key pair in 3248.793ms
+2026-06-24 11:09:18 | [INFO] | Signed text using RSA-2048 in 92.988ms
+2026-06-24 11:09:18 | [INFO] | Text signature verified successfully.
+2026-06-24 11:09:18 | [WARNING] | Text signature verification failed: invalid signature or tampered data
+2026-06-24 11:09:20 | [INFO] | Generated RSA-2048 key pair in 1933.720ms
+2026-06-24 11:09:20 | [WARNING] | Text signature verification failed: invalid signature or tampered data
+2026-06-24 11:09:20 | [INFO] | Generated RSA-2048 key pair in 411.753ms
+2026-06-24 11:09:21 | [INFO] | Signed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_file_signatures0\contract.pdf' (38 bytes) using RSA-2048 in 87.647ms
+2026-06-24 11:09:21 | [INFO] | File 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_file_signatures0\contract.pdf' signature verified successfully.
+2026-06-24 11:09:21 | [WARNING] | File 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-5\test_file_signatures0\contract.pdf' signature verification failed: mismatch/tampering
+2026-06-24 11:09:21 | [INFO] | Initialized new secure vault database.
+2026-06-24 11:09:21 | [WARNING] | Vault unlock attempt failed: MAC check failed
+2026-06-24 11:09:21 | [INFO] | Vault unlocked successfully.
+2026-06-24 11:09:21 | [INFO] | Added new secure credential record to vault.
+2026-06-24 11:09:21 | [INFO] | Updated vault record ID 1.
+2026-06-24 11:09:21 | [INFO] | Vault master password changed. Database re-encrypted.
+2026-06-24 11:09:21 | [WARNING] | Vault unlock attempt failed: MAC check failed
+2026-06-24 11:09:21 | [INFO] | Vault unlocked successfully.
+2026-06-24 11:09:21 | [INFO] | Deleted vault record ID 1.
+2026-06-29 16:06:34 | [CRITICAL] | Critical error on application launch: unknown option "-padding"
+2026-06-29 16:07:11 | [CRITICAL] | Critical error on application launch: unknown option "-padding"
+2026-06-29 16:07:38 | [CRITICAL] | Critical error on application launch: unknown option "-padding"
+2026-06-30 12:41:20 | [CRITICAL] | Critical error on application launch: unknown option "-padding"
+2026-06-30 12:42:50 | [CRITICAL] | Critical error on application launch: unknown option "-anchor"
+2026-06-30 12:43:38 | [INFO] | CryptoShield Pro started successfully.
+2026-06-30 12:43:59 | [INFO] | Generated secure AES-128 key
+2026-06-30 12:43:59 | [INFO] | Generated secure AES-192 key
+2026-06-30 12:43:59 | [INFO] | Generated secure AES-256 key
+2026-06-30 12:43:59 | [INFO] | Generated secure AES-256 key
+2026-06-30 12:44:00 | [INFO] | AES-256 encrypted text of length 36 in 31.092ms
+2026-06-30 12:44:00 | [INFO] | AES-256 decrypted text successfully in 0.348ms
+2026-06-30 12:44:00 | [INFO] | Generated secure AES-256 key
+2026-06-30 12:44:00 | [ERROR] | AES decryption failed: integrity check failed / MAC invalid
+2026-06-30 12:44:00 | [INFO] | Generated secure AES-128 key
+2026-06-30 12:44:00 | [INFO] | AES-128 encrypted file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_aes_file_encryption_decry0\secret.txt' -> 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_aes_file_encryption_decry0\secret.txt.enc' in 1.710ms
+2026-06-30 12:44:00 | [INFO] | AES-128 decrypted file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_aes_file_encryption_decry0\secret.txt.enc' -> 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_aes_file_encryption_decry0\secret_restored.txt' in 2.285ms
+2026-06-30 12:44:00 | [INFO] | Hashed text using SHA-256 in 1.110ms
+2026-06-30 12:44:00 | [INFO] | Hashed text using SHA-512 in 0.421ms
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_file_hashing0\data.bin' (4300 bytes) using SHA-256 in 0.623ms
+2026-06-30 12:44:00 | [INFO] | Exported hash to 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_export_hash0\hash_export.txt'
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.322ms
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.492ms
+2026-06-30 12:44:00 | [INFO] | Generated integrity baseline for 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor' with 2 files.
+2026-06-30 12:44:00 | [INFO] | Saved integrity baseline snapshot to 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\snapshot.baseline.json'
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.302ms
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.388ms
+2026-06-30 12:44:00 | [INFO] | Integrity check passed for directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor'. All files match baseline.
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_a.txt' (16 bytes) using SHA-256 in 0.426ms
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.362ms
+2026-06-30 12:44:00 | [CRITICAL] | Integrity check failed: Directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor' modified! (1 modified, 0 deleted)
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.273ms
+2026-06-30 12:44:00 | [CRITICAL] | Integrity check failed: Directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor' modified! (0 modified, 1 deleted)
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_a.txt' (7 bytes) using SHA-256 in 0.469ms
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_b.txt' (7 bytes) using SHA-256 in 0.355ms
+2026-06-30 12:44:00 | [INFO] | Hashed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor\file_c.txt' (7 bytes) using SHA-256 in 0.359ms
+2026-06-30 12:44:00 | [INFO] | Integrity check passed for directory 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_directory_integrity_check0\monitor'. All files match baseline.
+2026-06-30 12:44:02 | [INFO] | Generated RSA-2048 key pair in 2498.958ms
+2026-06-30 12:44:04 | [INFO] | Generated RSA-2048 key pair in 1363.578ms
+2026-06-30 12:44:08 | [INFO] | Generated RSA-2048 key pair in 4482.903ms
+2026-06-30 12:44:08 | [INFO] | RSA encrypted message in 3.523ms
+2026-06-30 12:44:08 | [INFO] | RSA decrypted message successfully in 107.781ms
+2026-06-30 12:44:09 | [INFO] | CryptoShield Pro closed.
+2026-06-30 12:44:09 | [INFO] | Generated RSA-2048 key pair in 968.223ms
+2026-06-30 12:44:09 | [INFO] | Securely shredded file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_file_shredder0\erase_me.txt' using 3 passes.
+2026-06-30 12:44:11 | [INFO] | Generated RSA-2048 key pair in 1409.778ms
+2026-06-30 12:44:11 | [INFO] | Signed text using RSA-2048 in 93.180ms
+2026-06-30 12:44:11 | [INFO] | Text signature verified successfully.
+2026-06-30 12:44:11 | [WARNING] | Text signature verification failed: invalid signature or tampered data
+2026-06-30 12:44:13 | [INFO] | Generated RSA-2048 key pair in 1768.627ms
+2026-06-30 12:44:13 | [WARNING] | Text signature verification failed: invalid signature or tampered data
+2026-06-30 12:44:19 | [INFO] | Generated RSA-2048 key pair in 6458.882ms
+2026-06-30 12:44:19 | [INFO] | Signed file 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_file_signatures0\contract.pdf' (38 bytes) using RSA-2048 in 108.757ms
+2026-06-30 12:44:19 | [INFO] | File 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_file_signatures0\contract.pdf' signature verified successfully.
+2026-06-30 12:44:19 | [WARNING] | File 'C:\Users\DELL\AppData\Local\Temp\pytest-of-DELL\pytest-6\test_file_signatures0\contract.pdf' signature verification failed: mismatch/tampering
+2026-06-30 12:44:19 | [INFO] | Initialized new secure vault database.
+2026-06-30 12:44:19 | [WARNING] | Vault unlock attempt failed: MAC check failed
+2026-06-30 12:44:19 | [INFO] | Vault unlocked successfully.
+2026-06-30 12:44:20 | [INFO] | Added new secure credential record to vault.
+2026-06-30 12:44:20 | [INFO] | Updated vault record ID 1.
+2026-06-30 12:44:20 | [INFO] | Vault master password changed. Database re-encrypted.
+2026-06-30 12:44:20 | [WARNING] | Vault unlock attempt failed: MAC check failed
+2026-06-30 12:44:20 | [INFO] | Vault unlocked successfully.
+2026-06-30 12:44:20 | [INFO] | Deleted vault record ID 1.
+2026-06-30 12:45:33 | [INFO] | CryptoShield Pro started successfully.
+2026-06-30 12:45:58 | [INFO] | CryptoShield Pro closed.
+2026-07-02 10:13:48 | [INFO] | CryptoShield Pro started successfully.
+2026-07-02 10:16:23 | [INFO] | Initialized new secure vault database.
+2026-07-02 10:16:30 | [INFO] | Vault unlocked successfully.
+2026-07-02 10:17:10 | [INFO] | Generated secure AES-256 key
+2026-07-02 10:18:37 | [INFO] | AES-256 encrypted file 'C:/Users/DELL/OneDrive/Pictures/Screenshots/Screenshot (292).png' -> 'C:/Users/DELL/OneDrive/Pictures/Screenshots/Screenshot (500)' in 11.442ms
+2026-07-02 10:21:19 | [INFO] | CryptoShield Pro closed.
